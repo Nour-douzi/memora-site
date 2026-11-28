@@ -1,0 +1,13 @@
+# MEMORA
+
+> Plateforme tunisienne de coffrets cadeaux personnalisés selon votre budget en dinars : anniversaire, mariage ou diplôme.
+
+## Pages principales
+
+- [Accueil](https://memora.vercel.app/): cadeaux personnalisés en Tunisie, un coffret selon votre budget
+- [Produits](https://memora.vercel.app/produits.html): catalogue des coffrets et prix en dinars
+- [Produit vedette](https://memora.vercel.app/produit-vedette.html): détail du coffret principal
+- [Guide cadeaux](https://memora.vercel.app/guide-cadeaux.html): idées par budget et par occasion
+- [FAQ](https://memora.vercel.app/faq.html): questions fréquentes sur commandes et livraison
+- [À propos](https://memora.vercel.app/a-propos.html): mission, clients et fonctionnement de MEMORA
+- [Contact](https://memora.vercel.app/contact.html): formulaire de demande et coordonnées
