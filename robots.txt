@@ -1,7 +1,13 @@
+
 User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /panier.html
+Disallow: /checkout.html
+Disallow: /confirmation.html
+Disallow: /compte.html
 Disallow: /login.html
+Disallow: /signup.html
+Disallow: /verification.html
 
-Sitemap: https://memora.vercel.app/sitemap.xml
+Sitemap: https://memora-site-yrog.vercel.app/sitemap.xml
